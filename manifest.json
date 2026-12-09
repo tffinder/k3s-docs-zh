@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "snapshot": "2026-12-01",
+    "pages": 72,
+    "segments": 7275,
+    "translated": 7275,
+    "source": "https://docs.k3s.io/",
+    "translation": "本译本由本代理与子代理基于英文源文档自行翻译，未调用外部翻译服务。命令、配置、程序输出和技术标识保留原文。",
+    "sourceCommit": "dd7696df6a9fc9beef393af34f3646d2ad37826e",
+    "sourceArchiveSha256": "998f7f32e111b80ba6223124fa4c8b92eec03bb7d534d1d0a00ee1c4a7497cfc",
+    "complete": true
+  },
+  "pages": [
+    {
+      "id": "introduction",
+      "title": "K3s - 轻量级Kubernetes",
+      "group": "start"
+    },
+    {
+      "id": "quick-start",
+      "title": "快速入门指南",
+      "group": "start"
+    },
+    {
+      "id": "installation/installation",
+      "title": "安装",
+      "group": "installation"
+    },
+    {
+      "id": "installation/requirements",
+      "title": "要求",
+      "group": "installation"
+    },
+    {
+      "id": "installation/configuration",
+      "title": "配置选项",
+      "group": "installation"
+    },
+    {
+      "id": "installation/private-registry",
+      "title": "私有镜像仓库配置",
+      "group": "installation"
+    },
+    {
+      "id": "installation/registry-mirror",
+      "title": "嵌入式镜像仓库镜像",
+      "group": "installation"
+    },
+    {
+      "id": "installation/airgap",
+      "title": "离线安装",
+      "group": "installation"
+    },
+    {
+      "id": "installation/server-roles",
+      "title": "管理服务器角色",
+      "group": "installation"
+    },
+    {
+      "id": "installation/packaged-components",
+      "title": "管理打包组件",
+      "group": "installation"
+    },
+    {
+      "id": "installation/uninstall",
+      "title": "卸载K3s",
+      "group": "installation"
+    },
+    {
+      "id": "datastore/datastore",
+      "title": "集群数据存储",
+      "group": "datastore"
+    },
+    {
+      "id": "datastore/backup-restore",
+      "title": "备份与恢复",
+      "group": "datastore"
+    },
+    {
+      "id": "datastore/ha-embedded",
+      "title": "高可用嵌入式etcd",
+      "group": "datastore"
+    },
+    {
+      "id": "datastore/ha",
+      "title": "高可用外部数据库",
+      "group": "datastore"
+    },
+    {
+      "id": "datastore/cluster-loadbalancer",
+      "title": "集群负载均衡器",
+      "group": "datastore"
+    },
+    {
+      "id": "upgrades/upgrades",
+      "title": "升级",
+      "group": "upgrades"
+    },
+    {
+      "id": "upgrades/killall",
+      "title": "停止K3s",
+      "group": "upgrades"
+    },
+    {
+      "id": "upgrades/manual",
+      "title": "手动升级",
+      "group": "upgrades"
+    },
+    {
+      "id": "upgrades/automated",
+      "title": "自动升级",
+      "group": "upgrades"
+    },
+    {
+      "id": "upgrades/roll-back",
+      "title": "回滚K3s",
+      "group": "upgrades"
+    },
+    {
+      "id": "security/security",
+      "title": "安全",
+      "group": "security"
+    },
+    {
+      "id": "security/secrets-encryption",
+      "title": "Secret加密",
+      "group": "security"
+    },
+    {
+      "id": "security/hardening-guide",
+      "title": "CIS加固指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-2.0",
+      "title": "CIS 2.0自评指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-1.12",
+      "title": "CIS 1.12自我评估指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-1.11",
+      "title": "CIS 1.11自我评估指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-1.10",
+      "title": "CIS 1.10自我评估指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-1.9",
+      "title": "CIS 1.9自评指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-1.8",
+      "title": "CIS 1.8自评指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-1.7",
+      "title": "CIS 1.7自评指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-1.24",
+      "title": "CIS 1.24自评指南",
+      "group": "security"
+    },
+    {
+      "id": "security/self-assessment-1.23",
+      "title": "CIS 1.23自我评估指南",
+      "group": "security"
+    },
+    {
+      "id": "cli/cli",
+      "title": "CLI工具",
+      "group": "cli"
+    },
+    {
+      "id": "cli/server",
+      "title": "server",
+      "group": "cli"
+    },
+    {
+      "id": "cli/agent",
+      "title": "agent",
+      "group": "cli"
+    },
+    {
+      "id": "cli/certificate",
+      "title": "证书",
+      "group": "cli"
+    },
+    {
+      "id": "cli/etcd-snapshot",
+      "title": "etcd-snapshot",
+      "group": "cli"
+    },
+    {
+      "id": "cli/secrets-encrypt",
+      "title": "secrets-encrypt",
+      "group": "cli"
+    },
+    {
+      "id": "cli/token",
+      "title": "token",
+      "group": "cli"
+    },
+    {
+      "id": "architecture",
+      "title": "架构",
+      "group": "architecture"
+    },
+    {
+      "id": "cluster-access",
+      "title": "集群访问",
+      "group": "architecture"
+    },
+    {
+      "id": "add-ons/helm",
+      "title": "Helm",
+      "group": "add-ons"
+    },
+    {
+      "id": "add-ons/import-images",
+      "title": "导入镜像",
+      "group": "add-ons"
+    },
+    {
+      "id": "add-ons/storage",
+      "title": "卷与存储",
+      "group": "add-ons"
+    },
+    {
+      "id": "networking/networking",
+      "title": "网络",
+      "group": "networking"
+    },
+    {
+      "id": "networking/basic-network-options",
+      "title": "基本网络选项",
+      "group": "networking"
+    },
+    {
+      "id": "networking/distributed-multicloud",
+      "title": "分布式混合云或多云集群",
+      "group": "networking"
+    },
+    {
+      "id": "networking/multus-ipams",
+      "title": "Multus和IPAM插件",
+      "group": "networking"
+    },
+    {
+      "id": "networking/networking-services",
+      "title": "网络服务",
+      "group": "networking"
+    },
+    {
+      "id": "advanced",
+      "title": "高级选项/配置",
+      "group": "advanced"
+    },
+    {
+      "id": "reference/env-variables",
+      "title": "环境变量",
+      "group": "reference"
+    },
+    {
+      "id": "reference/flag-deprecation",
+      "title": "标志弃用",
+      "group": "reference"
+    },
+    {
+      "id": "reference/metrics",
+      "title": "指标",
+      "group": "reference"
+    },
+    {
+      "id": "reference/resource-profiling",
+      "title": "资源分析",
+      "group": "reference"
+    },
+    {
+      "id": "faq",
+      "title": "常见问题",
+      "group": "other"
+    },
+    {
+      "id": "known-issues",
+      "title": "已知问题",
+      "group": "other"
+    },
+    {
+      "id": "related-projects",
+      "title": "相关项目",
+      "group": "other"
+    },
+    {
+      "id": "release-notes/v1.37.X",
+      "title": "v1.37.X",
+      "group": "release-notes"
+    },
+    {
+      "id": "release-notes/v1.36.X",
+      "title": "v1.36.X",
+      "group": "release-notes"
+    },
+    {
+      "id": "release-notes/v1.35.X",
+      "title": "v1.35.X",
+      "group": "release-notes"
+    },
+    {
+      "id": "release-notes/v1.34.X",
+      "title": "v1.34.X",
+      "group": "release-notes"
+    },
+    {
+      "id": "release-notes-old/v1.33.X",
+      "title": "v1.33.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.32.X",
+      "title": "v1.32.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.31.X",
+      "title": "v1.31.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.30.X",
+      "title": "v1.30.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.29.X",
+      "title": "v1.29.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.28.X",
+      "title": "v1.28.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.27.X",
+      "title": "v1.27.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.26.X",
+      "title": "v1.26.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.25.X",
+      "title": "v1.25.X",
+      "group": "release-notes-old"
+    },
+    {
+      "id": "release-notes-old/v1.24.X",
+      "title": "v1.24.X",
+      "group": "release-notes-old"
+    }
+  ]
+}

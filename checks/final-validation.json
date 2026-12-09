@@ -1,0 +1,376 @@
+{
+  "pages": 72,
+  "languages": 2,
+  "complete": true,
+  "translated": 7275,
+  "segments": 7275,
+  "internal_links_checked": 758,
+  "local_assets_checked": 10,
+  "source_files_checked": 72,
+  "remote_assets": [],
+  "source_archive_sha256": "998f7f32e111b80ba6223124fa4c8b92eec03bb7d534d1d0a00ee1c4a7497cfc",
+  "code_pages_identical": 72,
+  "issues": [],
+  "structure_checks": [
+    {
+      "page": "introduction",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "quick-start",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/installation",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/requirements",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/configuration",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/private-registry",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/registry-mirror",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/airgap",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/server-roles",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/packaged-components",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "installation/uninstall",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "datastore/datastore",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "datastore/backup-restore",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "datastore/ha-embedded",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "datastore/ha",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "datastore/cluster-loadbalancer",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "upgrades/upgrades",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "upgrades/killall",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "upgrades/manual",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "upgrades/automated",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "upgrades/roll-back",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/security",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/secrets-encryption",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/hardening-guide",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-2.0",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-1.12",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-1.11",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-1.10",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-1.9",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-1.8",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-1.7",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-1.24",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "security/self-assessment-1.23",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "cli/cli",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "cli/server",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "cli/agent",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "cli/certificate",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "cli/etcd-snapshot",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "cli/secrets-encrypt",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "cli/token",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "architecture",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "cluster-access",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "add-ons/helm",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "add-ons/import-images",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "add-ons/storage",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "networking/networking",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "networking/basic-network-options",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "networking/distributed-multicloud",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "networking/multus-ipams",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "networking/networking-services",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "advanced",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "reference/env-variables",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "reference/flag-deprecation",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "reference/metrics",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "reference/resource-profiling",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "faq",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "known-issues",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "related-projects",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes/v1.37.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes/v1.36.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes/v1.35.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes/v1.34.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.33.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.32.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.31.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.30.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.29.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.28.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.27.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.26.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.25.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    },
+    {
+      "page": "release-notes-old/v1.24.X",
+      "structure_identical": true,
+      "link_targets_identical": true
+    }
+  ]
+}

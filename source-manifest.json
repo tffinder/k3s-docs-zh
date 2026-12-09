@@ -1,0 +1,440 @@
+{
+  "source": "https://codeload.github.com/k3s-io/docs/zip/refs/heads/main",
+  "source_commit": "dd7696df6a9fc9beef393af34f3646d2ad37826e",
+  "snapshot_date": "2026-12-01",
+  "archive_sha256": "998f7f32e111b80ba6223124fa4c8b92eec03bb7d534d1d0a00ee1c4a7497cfc",
+  "files": [
+    {
+      "path": "add-ons/helm.md",
+      "characters": 11538,
+      "lines": 245,
+      "sha256": "07413b132a3db4cfcd0215d3c661e23d54e445e68e6be1fecce6b0787483f033"
+    },
+    {
+      "path": "add-ons/import-images.md",
+      "characters": 4798,
+      "lines": 86,
+      "sha256": "97e6aa1ad680e8437dda33fbf2461d4da2664f7c3d2c810a96be3ee9cf7d637d"
+    },
+    {
+      "path": "add-ons/storage.md",
+      "characters": 4911,
+      "lines": 174,
+      "sha256": "08855ee7dbc2c3ce6af9d437ada3c09f199cb1a4595377a5f4de4d9a1f910b07"
+    },
+    {
+      "path": "advanced.md",
+      "characters": 32642,
+      "lines": 550,
+      "sha256": "bb70bb5abc2c86cd6338d6d7e8031850c932b96458d6fd9643515ff28250555b"
+    },
+    {
+      "path": "architecture.md",
+      "characters": 5501,
+      "lines": 107,
+      "sha256": "558baad657e258376c8ba30ab8677ee538dbf1548ef620cbc17f3febcb23ef87"
+    },
+    {
+      "path": "cli/agent.md",
+      "characters": 14663,
+      "lines": 179,
+      "sha256": "33328b8b4dbedbab87e159b079236f2535d7e15cf2ab7f3de97fa026c091a267"
+    },
+    {
+      "path": "cli/certificate.md",
+      "characters": 20856,
+      "lines": 371,
+      "sha256": "db001d7746b82bc1bb14220b7a675c13fef2da6035b2647a3ca1ae49ddc516a8"
+    },
+    {
+      "path": "cli/cli.md",
+      "characters": 2175,
+      "lines": 19,
+      "sha256": "af77403a9d57c1f6daa1dfcefe4c44ccf364234cec9caee556d797638765e304"
+    },
+    {
+      "path": "cli/etcd-snapshot.md",
+      "characters": 23046,
+      "lines": 400,
+      "sha256": "c78a00b67f2dc5132e61e1e9d0f94cbc887ac279ffc9c93702834bb05a1bb119"
+    },
+    {
+      "path": "cli/secrets-encrypt.md",
+      "characters": 10707,
+      "lines": 413,
+      "sha256": "b76e19c1feeeda3909234c6e0d33850f8e0a705c1df14ed33bb547deb580c344"
+    },
+    {
+      "path": "cli/server.md",
+      "characters": 35305,
+      "lines": 320,
+      "sha256": "257e914263ba1ef27da67ca166b14abf07c3f0ac6f03dbac5a79a6ce15313160"
+    },
+    {
+      "path": "cli/token.md",
+      "characters": 8745,
+      "lines": 160,
+      "sha256": "7521f27442b136820b8f4b4970770b65333024cf2fd46708b487e7c5abcf1092"
+    },
+    {
+      "path": "cluster-access.md",
+      "characters": 1677,
+      "lines": 34,
+      "sha256": "596639d6ca713173a8846b30cf0a30d69983cd1e8eb672dfa52772bd80bab4be"
+    },
+    {
+      "path": "datastore/backup-restore.md",
+      "characters": 1809,
+      "lines": 34,
+      "sha256": "e6346ee268510aac6286f405654c9d399ca18d4fb404509aaca603fa63ab84ae"
+    },
+    {
+      "path": "datastore/cluster-loadbalancer.md",
+      "characters": 10385,
+      "lines": 339,
+      "sha256": "73b9e99cd8575357c371ed3d73fe06d3872616f9b8545d09c932491bf4780e93"
+    },
+    {
+      "path": "datastore/datastore.md",
+      "characters": 6809,
+      "lines": 97,
+      "sha256": "f2f8bc90182c151fa3535c2095da865af883e42ea925bb6735012b0b71d6aa90"
+    },
+    {
+      "path": "datastore/ha-embedded.md",
+      "characters": 3553,
+      "lines": 68,
+      "sha256": "c5c71b53584ec7e1728a49d78db9d8547ec9f0d46e03a33663866891d50d7208"
+    },
+    {
+      "path": "datastore/ha.md",
+      "characters": 6481,
+      "lines": 105,
+      "sha256": "8b90196e1e8a9abe57b82ec6ed21dd0a3418709b00573cc8507c72277e1522a4"
+    },
+    {
+      "path": "faq.md",
+      "characters": 3449,
+      "lines": 72,
+      "sha256": "4683557ad91a1bb99df7ed8a4bd0744ceaa2d1bf0b3477827c7b93488d4ba12b"
+    },
+    {
+      "path": "installation/airgap.md",
+      "characters": 10576,
+      "lines": 212,
+      "sha256": "447edd2f8cefdcbeda10757409b46f9401bd23b7a1b27f16e2b97d07daaa6684"
+    },
+    {
+      "path": "installation/configuration.md",
+      "characters": 10663,
+      "lines": 214,
+      "sha256": "3977eb64c8942f8d84d7d8c7c7b412f74770bf69035a9289fc5708a7502eff34"
+    },
+    {
+      "path": "installation/installation.md",
+      "characters": 1102,
+      "lines": 19,
+      "sha256": "4b5504fe795a96d3a3fa8eaf76d33ef39a827be0dc24cd2f912c31c19a15215d"
+    },
+    {
+      "path": "installation/packaged-components.md",
+      "characters": 5297,
+      "lines": 71,
+      "sha256": "c01d109e151362205bd873573c022855c9decc9d1f2355bb13ebd1fd34245e58"
+    },
+    {
+      "path": "installation/private-registry.md",
+      "characters": 12196,
+      "lines": 277,
+      "sha256": "b986acc7155f59577b44aa3ca807ef7e075a6eddcad16d7552e43a3a24dfc751"
+    },
+    {
+      "path": "installation/registry-mirror.md",
+      "characters": 8699,
+      "lines": 136,
+      "sha256": "7b14f966e42a3cf91e88e1f5ca311ce8e4f96f8c59c2c1edf02469ced7bce3da"
+    },
+    {
+      "path": "installation/requirements.md",
+      "characters": 11620,
+      "lines": 251,
+      "sha256": "efe869c3568bd11fd25b10817c0da5541fddadff96ffc60f88fb2bd32993e881"
+    },
+    {
+      "path": "installation/server-roles.md",
+      "characters": 2564,
+      "lines": 50,
+      "sha256": "3b9005451711f499a0864f0f704346b814c34faec5b831bceb761a7b4fc774e3"
+    },
+    {
+      "path": "installation/uninstall.md",
+      "characters": 1127,
+      "lines": 28,
+      "sha256": "b619ca40864a1926f98773801b72c972e7a03ef2979dcb55021183614ae95f1b"
+    },
+    {
+      "path": "introduction.md",
+      "characters": 1925,
+      "lines": 43,
+      "sha256": "8db2fc8e979c6d23ce2217e02ce172479fbbf67f5aff79b82dd0fe2192f91723"
+    },
+    {
+      "path": "known-issues.md",
+      "characters": 2978,
+      "lines": 41,
+      "sha256": "b0b466b5001d41eb9374fbbe94c5c960274752161df52131f32ec0342f957c29"
+    },
+    {
+      "path": "networking/basic-network-options.md",
+      "characters": 10621,
+      "lines": 169,
+      "sha256": "24e7770ad4ef57b8a798504664e77f5244d4aa98ad0af940126a0ef94a8d19c4"
+    },
+    {
+      "path": "networking/distributed-multicloud.md",
+      "characters": 4950,
+      "lines": 111,
+      "sha256": "de751e2d8a27bf46a13ecc2ee3f1e19ff1851d426561c7d2fe7c25a9a05b379b"
+    },
+    {
+      "path": "networking/multus-ipams.md",
+      "characters": 8435,
+      "lines": 211,
+      "sha256": "1b842d681390fc8a30e0fbe043eb31eb2892badac79a1a40ef1ba1c1a22d7709"
+    },
+    {
+      "path": "networking/networking-services.md",
+      "characters": 14073,
+      "lines": 204,
+      "sha256": "83d4c988dae61a08df85aaee176efe1bc39fb99af719dae9186e46f16c764e0b"
+    },
+    {
+      "path": "networking/networking.md",
+      "characters": 706,
+      "lines": 13,
+      "sha256": "bd675603378a73b0258d6240f6e51d952ccb3905add7126b1568a1458b84db37"
+    },
+    {
+      "path": "quick-start.md",
+      "characters": 2775,
+      "lines": 39,
+      "sha256": "29dd36a5c2bbca5227be830eed3372732d6635a61cd260c7b6f61cc5a7d540e5"
+    },
+    {
+      "path": "reference/env-variables.md",
+      "characters": 3836,
+      "lines": 60,
+      "sha256": "0eedd97ee706ae9fc60cd47c7510a3222f67345d61c8fd94339392779c2949ef"
+    },
+    {
+      "path": "reference/flag-deprecation.md",
+      "characters": 2086,
+      "lines": 31,
+      "sha256": "61fd224e56586146a4b6b5ea56171c8bbe586dde381051e30b31a2a44517bd73"
+    },
+    {
+      "path": "reference/metrics.md",
+      "characters": 4157,
+      "lines": 98,
+      "sha256": "bed8c8837c1847565bcf7c7771d6a1be7c95c3b649ecd452942ca36ba5394ad9"
+    },
+    {
+      "path": "reference/resource-profiling.md",
+      "characters": 9014,
+      "lines": 168,
+      "sha256": "819267bd3ac2a872e98bba61a3ada355e60d35cddccd72192de9e286c69f76c1"
+    },
+    {
+      "path": "related-projects.md",
+      "characters": 1566,
+      "lines": 25,
+      "sha256": "a0e16648c8ed4b86ae9b5741bdcd15c99feb752bdcd8497539fb95dac8bb4421"
+    },
+    {
+      "path": "release-notes/v1.34.X.md",
+      "characters": 44468,
+      "lines": 479,
+      "sha256": "b42347fb52c10a2c6590a978a320fa3a2321467a7a2ebd4de4d0fb2d67004b66"
+    },
+    {
+      "path": "release-notes/v1.35.X.md",
+      "characters": 35077,
+      "lines": 368,
+      "sha256": "1bc9b86d86f9b02cae36a9581540b1388ce83ef8f5b1820541347c1eb3f4b6c0"
+    },
+    {
+      "path": "release-notes/v1.36.X.md",
+      "characters": 20811,
+      "lines": 232,
+      "sha256": "6ab59e50fa8c953881be7802f57a5fd90d9af0fb92c39f7e69954d781a90079d"
+    },
+    {
+      "path": "release-notes/v1.37.X.md",
+      "characters": 13131,
+      "lines": 146,
+      "sha256": "a2e9570621a24d21c43306de40efca02533a01e8273d8889e213309eceb61169"
+    },
+    {
+      "path": "release-notes-old/v1.24.X.md",
+      "characters": 61223,
+      "lines": 532,
+      "sha256": "e0fc621c9d31f1a78fa7e56b5f82933e4c4aadc8397d7ba53f3457ab2654bcc9"
+    },
+    {
+      "path": "release-notes-old/v1.25.X.md",
+      "characters": 63804,
+      "lines": 582,
+      "sha256": "2b0813fb3394dc25b94e3b14b403e23e48fee45cb74decf4a866640a03fe1547"
+    },
+    {
+      "path": "release-notes-old/v1.26.X.md",
+      "characters": 62740,
+      "lines": 605,
+      "sha256": "98f26d1926a4d62449d74e55d9d9e6dfd8444f5aa5ea161afaff80437a13dece"
+    },
+    {
+      "path": "release-notes-old/v1.27.X.md",
+      "characters": 62612,
+      "lines": 628,
+      "sha256": "7fe823abb6745d99619ce74362e3c5758782490c483dd6775267a19f412d5ff7"
+    },
+    {
+      "path": "release-notes-old/v1.28.X.md",
+      "characters": 50613,
+      "lines": 528,
+      "sha256": "440e3c827f732aed3ec46f7cffbb0e192bc5f80dc23b897e6b38cee1e156d292"
+    },
+    {
+      "path": "release-notes-old/v1.29.X.md",
+      "characters": 53598,
+      "lines": 550,
+      "sha256": "16f1f2dc4a20f075496388cfb2d3c68ed8d9576b91069d1f33f08855bcfbde71"
+    },
+    {
+      "path": "release-notes-old/v1.30.X.md",
+      "characters": 41734,
+      "lines": 418,
+      "sha256": "3317b8124cdde3de3cd84f3a8aa39baadabb140f111adfdd3022117b852f2e41"
+    },
+    {
+      "path": "release-notes-old/v1.31.X.md",
+      "characters": 39281,
+      "lines": 403,
+      "sha256": "1b33229e3ebc6cc8ce06a9505eed412b6bb43c13555000c85299dd9987b4218b"
+    },
+    {
+      "path": "release-notes-old/v1.32.X.md",
+      "characters": 49158,
+      "lines": 510,
+      "sha256": "c74944fc07076c77b1d79c275bbea62e405a23108e3f5ed4ef5f9baec1070d20"
+    },
+    {
+      "path": "release-notes-old/v1.33.X.md",
+      "characters": 46806,
+      "lines": 486,
+      "sha256": "db2272cf109a211ca8c6796ce22a4d65d65014c1b18638ec291f257023de6ebd"
+    },
+    {
+      "path": "security/hardening-guide.md",
+      "characters": 21042,
+      "lines": 684,
+      "sha256": "a49064f4e9a4a3c1c006920d1426425ad3fdffe8347115b0ef0a19950c94a967"
+    },
+    {
+      "path": "security/secrets-encryption.md",
+      "characters": 2663,
+      "lines": 84,
+      "sha256": "6c7b80d847e0cba2ab4dbed0520e16c595a7ad516a6972df7dfd19b6eafb3ee3"
+    },
+    {
+      "path": "security/security.md",
+      "characters": 739,
+      "lines": 18,
+      "sha256": "4968e7c7a0262c0d779aee4767ffee64a876d844e96ed85c0e6ade93551075da"
+    },
+    {
+      "path": "security/self-assessment-1.10.md",
+      "characters": 214614,
+      "lines": 3315,
+      "sha256": "115139df60d8ae2ea83da1af2a83bcb442f49dead56fcc772a9c4a2036eea21b"
+    },
+    {
+      "path": "security/self-assessment-1.11.md",
+      "characters": 221718,
+      "lines": 3409,
+      "sha256": "6c4dcdf147e89e34bdb40b6e4b30c5258a9becb2633984b5f7f0c625d259eefd"
+    },
+    {
+      "path": "security/self-assessment-1.12.md",
+      "characters": 212071,
+      "lines": 3506,
+      "sha256": "87d9d620f2227f3543871ee548c89d598f0199a0c5b355b859be25daaadeecf1"
+    },
+    {
+      "path": "security/self-assessment-1.23.md",
+      "characters": 148833,
+      "lines": 2953,
+      "sha256": "16d194990ee1cb53160423f1f8aa997363043716125d11fefc09320cf2899b05"
+    },
+    {
+      "path": "security/self-assessment-1.24.md",
+      "characters": 189562,
+      "lines": 2819,
+      "sha256": "1ad4fa898a3510c8af9f407a3f00803177f46d34b02a6474b98c318762b87bc4"
+    },
+    {
+      "path": "security/self-assessment-1.7.md",
+      "characters": 186738,
+      "lines": 2828,
+      "sha256": "82f38d670ec0a140515c6158abcfd16744e4bdf08123441c280574c56046a30d"
+    },
+    {
+      "path": "security/self-assessment-1.8.md",
+      "characters": 181570,
+      "lines": 2836,
+      "sha256": "4c3a6bd2aee192a92a9f1b12d715bc67afd69a265ce1c57b26a682f8ec49d6e1"
+    },
+    {
+      "path": "security/self-assessment-1.9.md",
+      "characters": 199660,
+      "lines": 3051,
+      "sha256": "80220f57061682696c6b7959799de08c26b94b12c21701f83148ce19998390c1"
+    },
+    {
+      "path": "security/self-assessment-2.0.md",
+      "characters": 212063,
+      "lines": 3506,
+      "sha256": "2e1930eb31e751745dee2a023f70dece8738eedda1dd73e99149ce0e1f78bcc1"
+    },
+    {
+      "path": "upgrades/automated.md",
+      "characters": 9811,
+      "lines": 181,
+      "sha256": "063c40e03f57e7eef1e3cbfef63464638559b263da5f4d42aafb2319461340a5"
+    },
+    {
+      "path": "upgrades/killall.md",
+      "characters": 1220,
+      "lines": 73,
+      "sha256": "b0da4cb2f46615e9320500369bc83f8815d67ef674d49d2bdce3e6653104d1e9"
+    },
+    {
+      "path": "upgrades/manual.md",
+      "characters": 4808,
+      "lines": 80,
+      "sha256": "ea07957b86def3c106e9180a411094e5d2a63f4a117910ffd509c849538c832f"
+    },
+    {
+      "path": "upgrades/roll-back.md",
+      "characters": 5408,
+      "lines": 165,
+      "sha256": "487dc6298269e96241475660e007eed1c145d8b3ec34848d2de8963cac48b6b6"
+    },
+    {
+      "path": "upgrades/upgrades.md",
+      "characters": 1606,
+      "lines": 21,
+      "sha256": "68db102bb2a647fcd5c7e203b65b4bd47200399eeb0b98c309e26adc123ce2a0"
+    }
+  ]
+}

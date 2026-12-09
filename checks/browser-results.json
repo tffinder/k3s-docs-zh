@@ -1,0 +1,106 @@
+{
+  "initial": {
+    "title": "K3s - 轻量级Kubernetes · K3s离线文档",
+    "loaded": true,
+    "pages": 72,
+    "article": "K3s - 轻量级Kubernetes\n\n轻量级Kubernetes。易于安装，内存占用减半，所有功能尽在一个不到100 MB的二进制文件中。\n\n非常适合：\n\n边缘计算\n家庭实验室\n物联网（IoT）\n持续集成（CI）\n开发\n单板计算机（ARM）\n离线隔离环境\n嵌入式K8s\n无法花精力攻读“K8s集群学博士”的场景\n什么是K3s？\n\nK3s是完全符合Kuber",
+    "width": 1424,
+    "overflow": false
+  },
+  "screenshots": [
+    "D:\\AI\\k3s\\checks\\desktop.png",
+    "D:\\AI\\k3s\\checks\\architecture.png",
+    "D:\\AI\\k3s\\checks\\search.png",
+    "D:\\AI\\k3s\\checks\\security.png",
+    "D:\\AI\\k3s\\checks\\mobile.png",
+    "D:\\AI\\k3s\\checks\\mobile-table.png",
+    "D:\\AI\\k3s\\checks\\architecture-en.png"
+  ],
+  "allPages": {
+    "checked": 72,
+    "englishChecked": 72,
+    "problems": []
+  },
+  "images": [
+    {
+      "src": "img-zh/how-it-works-k3s-revised.svg",
+      "loaded": true
+    },
+    {
+      "src": "img-zh/k3s-architecture-single-server.svg",
+      "loaded": true
+    },
+    {
+      "src": "img-zh/k3s-architecture-ha-embedded.svg",
+      "loaded": true
+    },
+    {
+      "src": "img-zh/k3s-architecture-ha-external.svg",
+      "loaded": true
+    },
+    {
+      "src": "img-zh/k3s-production-setup.svg",
+      "loaded": true
+    }
+  ],
+  "search": {
+    "input": true,
+    "results": "找到39篇文档 · 标题与全文搜索\n证书CLI工具\nk3s certificate 客户端和服务器证书 K3s客户端和服务器证书自签发之日起有效期为365天。 每次K3s启动时，都会自动续期所有已过期或距离过期不足120天的证书。 此续期操作会复用现有密钥，并延长现有证书的有效期。 如果你希望生成新的证书和密钥，而不是延长现有证书的有效期，…\nK3s - 轻量级Kubernetes开始使用\n…es控制平面组件的运行都封装在单个二进制文件和进程中，使K3s能够自动执行和管理证书分发等复杂的集群操作。 最大程度减少了外部依赖；仅要求具备现代内核和cgroup挂载。 打包所需依赖，轻松创建“开箱即用”的集群： containerd / cri-dockerd容器运行时（CRI） Fl…\n私有镜像仓库配置安装\n…registries.yaml。 如果私有镜像仓库需要身份验证、使用自定义TLS证书或不使用TLS，则需要在每个将从该镜像仓库拉取镜像的节点上配置registries.yaml。 请注意，服务器节点默认可被调度。如果没有为服务器节点设置污点，并且将在其上运行工作负载， 请确保也在每个服务器…\n嵌入式镜像仓库镜像安装\n…建议这样做。 安全性 身份验证 访问嵌入式镜像的镜像仓库API，需要有效的客户端证书，且该证书必须由集群的客户端证书颁发机构签名。 访问分布式哈希表的点对点网络，需要"
+  },
+  "longPage": {
+    "chars": 34928,
+    "tables": 0,
+    "codeBlocks": 211,
+    "overflow": false
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "articleChars": 1020
+  },
+  "mobileMenu": {
+    "opened": true,
+    "closed": true
+  },
+  "mobilePages": {
+    "checked": 72,
+    "problems": []
+  },
+  "mobileTable": {
+    "tables": 5,
+    "scrollRegions": 5,
+    "overflow": false
+  },
+  "englishImages": [
+    "img/how-it-works-k3s-revised.svg",
+    "img/k3s-architecture-single-server.svg",
+    "img/k3s-architecture-ha-embedded.svg",
+    "img/k3s-architecture-ha-external.svg",
+    "img/k3s-production-setup.svg"
+  ],
+  "anchorNavigation": {
+    "hash": "#servers-and-agents",
+    "expected": "#servers-and-agents",
+    "targetFound": true,
+    "top": 100.296875
+  },
+  "crossPageNavigation": {
+    "expected": "advanced",
+    "actual": "advanced",
+    "title": "高级选项/配置"
+  },
+  "searchInteraction": {
+    "count": 39,
+    "targetMatched": true,
+    "emptyMessage": true
+  },
+  "copyCode": {
+    "matched": true,
+    "length": 36,
+    "button": "已复制 ✓"
+  },
+  "offline": true,
+  "runtimeErrors": [],
+  "networkRequests": [],
+  "problems": []
+}

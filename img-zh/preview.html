@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>K3s中文架构图校样</title><style>html,body{margin:0;padding:0;background:#fff}img{display:block;width:1350px;height:900px;object-fit:contain}</style></head>
+<body><img id="diagram" alt="K3s中文架构图校样"><script>
+"use strict";
+const allowed=["how-it-works-k3s-revised.svg","k3s-architecture-single-server.svg","k3s-architecture-ha-embedded.svg","k3s-architecture-ha-external.svg","k3s-production-setup.svg"];
+const name=new URLSearchParams(location.search).get("diagram");
+document.getElementById("diagram").src=allowed.includes(name)?name:allowed[0];
+</script></body>
+</html>

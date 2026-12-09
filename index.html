@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="K3s离线中文文档，2026-12-01源快照，模型自行翻译的非官方译本。">
+  <title>K3s · 离线中文文档</title>
+  <link rel="stylesheet" href="./app.css">
+</head>
+<body>
+  <a class="skip-link" href="#article">跳转到正文</a>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+  <button class="sidebar-scrim" id="sidebar-scrim" type="button" aria-label="关闭文档目录" hidden></button>
+
+  <aside class="sidebar" id="sidebar" aria-label="文档导航">
+    <div class="sidebar-brand">
+      <a class="brand" href="?doc=introduction" aria-label="K3s文档首页">
+        <span class="brand-symbol" aria-hidden="true">K3s<span></span></span>
+        <span class="brand-name">离线中文文档<span>轻量 Kubernetes，随时查阅</span></span>
+      </a>
+      <button class="icon-button sidebar-close" id="sidebar-close" type="button" aria-label="关闭文档目录">×</button>
+    </div>
+    <div class="nav-heading"><span>文档目录</span><button class="text-button" id="collapse-groups" type="button">折叠全部</button></div>
+    <nav class="sidebar-nav" id="doc-navigation" aria-label="按主题浏览"></nav>
+    <div class="sidebar-footer">
+      <span class="offline-status"><span aria-hidden="true"></span>离线阅读 · 无需服务器</span>
+      <p id="snapshot-label">源快照：2026-12-01</p>
+      <p id="translation-count"></p>
+      <p>模型自行翻译 · 非官方译本</p>
+      <p class="sidebar-disclaimer">命令与配置代码保留原样；外部链接需联网访问。</p>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <button class="icon-button menu-button" id="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="打开文档目录"><span aria-hidden="true">☰</span></button>
+    <div class="search-shell" id="search-shell">
+      <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg></span>
+      <input id="search-input" type="search" placeholder="搜索标题与正文…" aria-label="搜索文档" aria-controls="search-results" aria-expanded="false" autocomplete="off" spellcheck="false">
+      <kbd class="search-shortcut" id="search-shortcut">Ctrl K</kbd>
+      <section class="search-results" id="search-results" aria-label="搜索结果" hidden>
+        <div class="search-results-heading" id="search-status" role="status" aria-live="polite"></div>
+        <div id="search-result-list"></div>
+      </section>
+    </div>
+    <span class="header-offline" title="应用无需网络即可使用"><span aria-hidden="true"></span>本地文档</span>
+    <button class="language-button" id="language-toggle" type="button" aria-label="切换到英文原文" aria-pressed="false"><span aria-hidden="true">中 / EN</span><span id="language-toggle-label">英文原文</span></button>
+  </header>
+
+  <div class="page-layout">
+    <main class="main-content" id="main-content">
+      <div class="document-context"><span id="document-group">K3s文档</span><span aria-hidden="true">/</span><span class="language-badge" id="language-badge">简体中文译文</span></div>
+      <div class="document-notice" id="document-notice" role="status" hidden></div>
+      <article class="prose" id="article" tabindex="-1" aria-label="文档正文"><h1>K3s离线中文文档</h1><p>正在载入本地文档数据…</p></article>
+      <footer class="document-footer" id="document-footer">
+        <div class="source-details"><span>源文件</span><code id="source-path"></code><a id="source-link" target="_blank" rel="noopener noreferrer" hidden>查看源文 ↗（联网）</a></div>
+        <p>本页中文由模型自行翻译，属于非官方译本。命令、路径、版本号与配置标识按原文保留；执行前请结合你的环境确认。</p>
+      </footer>
+      <nav class="page-navigation" id="page-navigation" aria-label="相邻文档"></nav>
+    </main>
+    <aside class="toc-panel" aria-label="本页导航">
+      <div class="toc-title">本页目录</div>
+      <nav id="toc" aria-label="本页目录"></nav>
+      <a class="back-to-top" href="#article">返回顶部 ↑</a>
+    </aside>
+  </div>
+  <noscript><div class="noscript-notice">请启用JavaScript以阅读随附的本地文档。无需连接互联网。</div></noscript>
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

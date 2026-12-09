@@ -1,0 +1,481 @@
+{
+  "pages": 72,
+  "segments": 7275,
+  "translated": 7275,
+  "missing": 0,
+  "issues": [],
+  "batches": [
+    {
+      "batch": "batch-000.json",
+      "expected": 157,
+      "translated": 157
+    },
+    {
+      "batch": "batch-001.json",
+      "expected": 151,
+      "translated": 151
+    },
+    {
+      "batch": "batch-002.json",
+      "expected": 171,
+      "translated": 171
+    },
+    {
+      "batch": "batch-003.json",
+      "expected": 158,
+      "translated": 158
+    },
+    {
+      "batch": "batch-004.json",
+      "expected": 177,
+      "translated": 177
+    },
+    {
+      "batch": "batch-005.json",
+      "expected": 137,
+      "translated": 137
+    },
+    {
+      "batch": "batch-006.json",
+      "expected": 177,
+      "translated": 177
+    },
+    {
+      "batch": "batch-007.json",
+      "expected": 159,
+      "translated": 159
+    },
+    {
+      "batch": "batch-008.json",
+      "expected": 150,
+      "translated": 150
+    },
+    {
+      "batch": "batch-009.json",
+      "expected": 183,
+      "translated": 183
+    },
+    {
+      "batch": "batch-010.json",
+      "expected": 150,
+      "translated": 150
+    },
+    {
+      "batch": "batch-011.json",
+      "expected": 116,
+      "translated": 116
+    },
+    {
+      "batch": "batch-012.json",
+      "expected": 191,
+      "translated": 191
+    },
+    {
+      "batch": "batch-013.json",
+      "expected": 244,
+      "translated": 244
+    },
+    {
+      "batch": "batch-014.json",
+      "expected": 262,
+      "translated": 262
+    },
+    {
+      "batch": "batch-015.json",
+      "expected": 267,
+      "translated": 267
+    },
+    {
+      "batch": "batch-016.json",
+      "expected": 163,
+      "translated": 163
+    },
+    {
+      "batch": "batch-017.json",
+      "expected": 223,
+      "translated": 223
+    },
+    {
+      "batch": "batch-018.json",
+      "expected": 209,
+      "translated": 209
+    },
+    {
+      "batch": "batch-019.json",
+      "expected": 218,
+      "translated": 218
+    },
+    {
+      "batch": "batch-020.json",
+      "expected": 316,
+      "translated": 316
+    },
+    {
+      "batch": "batch-021.json",
+      "expected": 230,
+      "translated": 230
+    },
+    {
+      "batch": "batch-022.json",
+      "expected": 234,
+      "translated": 234
+    },
+    {
+      "batch": "batch-023.json",
+      "expected": 263,
+      "translated": 263
+    },
+    {
+      "batch": "batch-024.json",
+      "expected": 271,
+      "translated": 271
+    },
+    {
+      "batch": "batch-025.json",
+      "expected": 230,
+      "translated": 230
+    },
+    {
+      "batch": "batch-026.json",
+      "expected": 251,
+      "translated": 251
+    },
+    {
+      "batch": "batch-027.json",
+      "expected": 224,
+      "translated": 224
+    },
+    {
+      "batch": "batch-028.json",
+      "expected": 224,
+      "translated": 224
+    },
+    {
+      "batch": "batch-029.json",
+      "expected": 263,
+      "translated": 263
+    },
+    {
+      "batch": "batch-030.json",
+      "expected": 210,
+      "translated": 210
+    },
+    {
+      "batch": "batch-031.json",
+      "expected": 200,
+      "translated": 200
+    },
+    {
+      "batch": "batch-032.json",
+      "expected": 241,
+      "translated": 241
+    },
+    {
+      "batch": "batch-033.json",
+      "expected": 248,
+      "translated": 248
+    },
+    {
+      "batch": "batch-034.json",
+      "expected": 161,
+      "translated": 161
+    },
+    {
+      "batch": "batch-035.json",
+      "expected": 46,
+      "translated": 46
+    }
+  ],
+  "unresolved_links": [],
+  "code_checks": [
+    {
+      "page": "add-ons/helm.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "add-ons/import-images.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "add-ons/storage.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "advanced.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "architecture.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "cli/agent.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "cli/certificate.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "cli/cli.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "cli/etcd-snapshot.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "cli/secrets-encrypt.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "cli/server.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "cli/token.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "cluster-access.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "datastore/backup-restore.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "datastore/cluster-loadbalancer.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "datastore/datastore.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "datastore/ha-embedded.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "datastore/ha.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "faq.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/airgap.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/configuration.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/installation.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/packaged-components.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/private-registry.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/registry-mirror.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/requirements.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/server-roles.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "installation/uninstall.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "introduction.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "known-issues.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "networking/basic-network-options.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "networking/distributed-multicloud.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "networking/multus-ipams.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "networking/networking-services.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "networking/networking.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "quick-start.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "reference/env-variables.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "reference/flag-deprecation.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "reference/metrics.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "reference/resource-profiling.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "related-projects.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes/v1.34.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes/v1.35.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes/v1.36.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes/v1.37.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.24.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.25.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.26.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.27.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.28.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.29.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.30.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.31.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.32.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "release-notes-old/v1.33.X.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/hardening-guide.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/secrets-encryption.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/security.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-1.10.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-1.11.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-1.12.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-1.23.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-1.24.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-1.7.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-1.8.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-1.9.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "security/self-assessment-2.0.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "upgrades/automated.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "upgrades/killall.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "upgrades/manual.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "upgrades/roll-back.md",
+      "identical_fenced_code": true
+    },
+    {
+      "page": "upgrades/upgrades.md",
+      "identical_fenced_code": true
+    }
+  ],
+  "groups": 14
+}
