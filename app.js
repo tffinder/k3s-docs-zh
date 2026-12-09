@@ -186,7 +186,8 @@
     article.querySelectorAll("a[href]").forEach((link) => {
       try {
         const url = new URL(link.getAttribute("href"), window.location.href);
-        if (/^https?:$/.test(url.protocol)) {
+        const samePage = url.protocol === window.location.protocol && url.host === window.location.host && url.pathname === window.location.pathname;
+        if (/^https?:$/.test(url.protocol) && !samePage) {
           link.classList.add("external-link");
           link.target = "_blank";
           link.rel = "noopener noreferrer";
